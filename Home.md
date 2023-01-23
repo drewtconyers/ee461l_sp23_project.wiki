@@ -6,4 +6,4 @@ Professor: Abhay Samant
 
 TA: 
 
-Members: Drew Conyers, Nguyen Pham
+Members: Drew Conyers, Nguyen Pham, Kevin Fernandez, Marco Flores, Veronica Sanchez
