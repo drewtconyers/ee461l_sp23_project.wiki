@@ -4,7 +4,7 @@ Section: 17475
 
 Professor: Abhay Samant
 
-TA: 
+TA: Abhi Sridhar
 
 Members: Drew Conyers, Nguyen Pham, Kevin Fernandez, Marco Flores, Veronica Sanchez
 
